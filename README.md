@@ -21,9 +21,6 @@ I love building modern web applications, developing backend systems, solving rea
 <a href="https://www.linkedin.com/in/amit-sherakhane-b39406355/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a[ href="https://www.linkedin.com/in/amit-sherakhane-b39406355//" >
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
 </p>
 
 - 💬 If you have any questions or feedback, feel free to reach out!
