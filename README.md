@@ -1,4 +1,8 @@
 
+<!-- ========================================= -->
+<!-- AMITH SHERAKHANE - GITHUB PROFILE README -->
+<!-- ========================================= -->
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:001529,100:002b49&height=220&section=header&text=AMITH%20SHERAKHANE&fontSize=52&fontColor=FFFFFF&fontAlignY=48&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=16&descColor=00D9FF&descAlignY=72" width="100%" />
@@ -17,11 +21,22 @@
 
 ---
 
-I love building modern web applications, developing backend systems, solving real-world problems, and exploring cloud technologies. I enjoy learning new technologies and turning ideas into practical applications.
+## 👨‍💻 About Me
+
+I'm a passionate Python Full Stack Developer interested in building modern web applications, developing backend systems, solving real-world problems and exploring cloud technologies.
+
+- 🎓 BCA Graduate – Karnatak University, Dharwad
+- 💻 Python Full Stack Developer
+- ☁️ AWS Cloud Enthusiast
+- 🐳 Learning Docker and DevOps
+- 🚀 Interested in scalable application development
+- 🏆 National-Level Cloud Demonstration Champion – CloudNex 2K26
+
+---
 
 ## 🤝 Connect With Me
 
-<div align="left">
+<div align="center">
 
 <a href="https://github.com/Amith1018">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -33,58 +48,56 @@ I love building modern web applications, developing backend systems, solving rea
 
 </div>
 
-- 💬 Feel free to connect with me for collaboration, projects or technical discussions!
-
 ---
 
-## 🔭 I'm Currently Working On
+## 🔭 Currently Working On
 
-- Student Management System (Django)
-- Parking Slot Exchange Platform
+- Student Management System – Django
+- Parking Slot Exchange Platform – Django
 - SmartPark – Smart Parking Platform
-- Building scalable backend applications
-- Exploring AWS cloud deployment
+- Backend API Development
+- Cloud Application Deployment
 
 ---
 
-## 🌱 I'm Currently Learning
+## 🌱 Currently Learning
 
-- Advanced Python & Django
-- Django REST Framework
+- Advanced Python
+- Django & Django REST Framework
 - React.js
-- AWS Cloud Services
+- AWS Cloud Architecture
 - Docker & DevOps
 - Linux Administration
 
 ---
 
-## 💻 My Technical Skills
+## 💻 Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,js,html,css"/>
 </p>
 
-**Frameworks & Libraries**
+### Frameworks & Libraries
 
 <p>
 <img src="https://skillicons.dev/icons?i=django,flask,react,bootstrap"/>
 </p>
 
-**Databases**
+### Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase"/>
 </p>
 
-**Cloud & DevOps**
+### Cloud & DevOps
 
 <p>
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github"/>
 </p>
 
-**Development Tools**
+### Development Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=vscode,postman,pycharm"/>
@@ -96,21 +109,21 @@ I love building modern web applications, developing backend systems, solving rea
 
 ### 01. Student Management System
 
-A web-based application for managing student information, attendance, academic results and administrative activities.
+A web-based application designed to manage student information, attendance, academic results and administrative activities.
 
-**Tech Stack:** Python | Django | MySQL | HTML | CSS | JavaScript
+**Technologies:** Python | Django | MySQL | HTML | CSS | JavaScript
 
 ### 02. Parking Slot Exchange Platform
 
-A Django-based platform that allows users to share and exchange available parking slots.
+A Django-based application that allows users to share and exchange available parking slots.
 
-**Tech Stack:** Python | Django | MySQL | HTML | CSS | JavaScript
+**Technologies:** Python | Django | MySQL | HTML | CSS | JavaScript
 
 ### 03. SmartPark – Smart Parking Platform
 
 A cloud-based smart parking solution designed to monitor parking occupancy and provide parking availability information.
 
-**Tech Stack:** AWS | EC2 | ALB | Auto Scaling | RDS | Flask | React
+**Technologies:** AWS | EC2 | ALB | Auto Scaling | RDS | Flask | React
 
 <div align="center">
 
@@ -124,7 +137,7 @@ A cloud-based smart parking solution designed to monitor parking occupancy and p
 
 ## ☁️ AWS & DevOps Experience
 
-- EC2 instance creation and management
+- AWS EC2 instance creation and management
 - IAM users, roles and permissions
 - S3 storage and static website hosting
 - VPC and Security Group configuration
@@ -150,13 +163,19 @@ A cloud-based smart parking solution designed to monitor parking occupancy and p
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Amith1018&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub Statistics"/>
+<a href="https://github.com/Amith1018">
+<img src="https://img.shields.io/github/followers/Amith1018?style=for-the-badge&logo=github&label=Followers&color=00D9FF"/>
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amith1018&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
+<a href="https://github.com/Amith1018?tab=repositories">
+<img src="https://img.shields.io/badge/Public_Repositories-Explore-181717?style=for-the-badge&logo=github"/>
+</a>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Amith1018&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Streak"/>
+<a href="https://github.com/Amith1018">
+<img src="https://streak-stats.demolab.com?user=Amith1018&theme=tokyonight&hide_border=true" width="85%" alt="GitHub Contribution Streak"/>
+</a>
 
 </div>
 
@@ -166,13 +185,15 @@ A cloud-based smart parking solution designed to monitor parking occupancy and p
 
 <div align="center">
 
+**Explore my GitHub contribution calendar**
+
 <a href="https://github.com/Amith1018">
-<img src="https://img.shields.io/badge/VIEW_CONTRIBUTION_CALENDAR-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_CONTRIBUTIONS-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Consistent learning. Continuous coding. Better solutions.**
+Consistent learning. Continuous coding. Better solutions.
 
 </div>
 
@@ -186,10 +207,8 @@ A cloud-based smart parking solution designed to monitor parking occupancy and p
 <img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
-
 <a href="https://github.com/Amith1018?tab=stars">
-<img src="https://img.shields.io/badge/MY_STARRED_PROJECTS-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/STARRED_PROJECTS-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </div>
